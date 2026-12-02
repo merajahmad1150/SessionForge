@@ -1,0 +1,80 @@
+# ---------------------------------------------------------------------------
+# SessionForge .gitignore - keeps secrets, logins and personal data OUT of GitHub
+# ---------------------------------------------------------------------------
+
+# Python / virtual environments / uv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.uv_cache/
+.tools/
+.pytest_cache/
+
+# Secrets and credentials (use .env locally; only .env.example is committed)
+.env
+.env.*
+!.env.example
+config.local.json
+credentials.json
+secrets.*
+*.key
+*.pem
+*.p12
+*.pfx
+.personal-terms.txt
+
+# Your sessions: cookies, logins, history, settings. NEVER upload these.
+profiles/*
+!profiles/.gitkeep
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+*.log
+CRASH_*
+
+# Model weights / caches (none are used today; kept for future features - download on first run instead)
+models/
+weights/
+checkpoints/
+.cache/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# Generated output and large media
+output/
+outputs/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Archives (a zip of your folder could contain personal data)
+*.zip
+*.rar
+*.7z
+
+# Personal / test data folders
+private/
+personal/
+test_data/
+samples/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+.tmp_install/

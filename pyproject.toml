@@ -1,0 +1,25 @@
+[project]
+name = "sessionforge"
+version = "1.3.0"
+description = "Run many isolated, always-logged-in browser sessions side by side (Brave, Chrome, Firefox, Tor and more)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "merajahmad1150" }]
+# Verified by parsing every import in app/: these are the only third-party packages used.
+# No AI models/weights, no torch/torchaudio, nothing version-sensitive beyond the minimums below.
+dependencies = [
+    "customtkinter>=5.2.2",   # window widgets
+    "psutil>=5.9.0",          # finds and closes browser processes
+    "colorama>=0.4.6",        # coloured console (optional at runtime)
+]
+
+[project.optional-dependencies]
+dev = ["pillow>=10.0"]        # only for scripts/make_logo.py
+
+[project.urls]
+Homepage = "https://github.com/merajahmad1150/SessionForge"
+Issues = "https://github.com/merajahmad1150/SessionForge/issues"
+
+[tool.uv]
+package = false               # an application, not a library

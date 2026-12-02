@@ -1,0 +1,5 @@
+# Kept in sync with pyproject.toml. Used by setup.bat:
+#   uv pip install -r requirements.txt --python .venv\Scripts\python.exe
+customtkinter>=5.2.2
+psutil>=5.9.0
+colorama>=0.4.6

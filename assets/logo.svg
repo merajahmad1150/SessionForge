@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="SessionForge logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0EA5E9"/><stop offset="0.5" stop-color="#14B8A6"/><stop offset="1" stop-color="#2BB673"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <rect x="190" y="96" width="262" height="220" rx="30" fill="#fff" fill-opacity="0.35"/>
+  <rect x="130" y="146" width="262" height="220" rx="30" fill="#fff" fill-opacity="0.59"/>
+  <rect x="70" y="196" width="262" height="220" rx="30" fill="#fff"/>
+  <path d="M70 226a30 30 0 0 1 30-30h202a30 30 0 0 1 30 30v26H70z" fill="#F59E0B"/>
+  <circle cx="100" cy="224" r="8" fill="#F43F5E"/><circle cx="128" cy="224" r="8" fill="#fff"/><circle cx="156" cy="224" r="8" fill="#2BB673"/>
+  <rect x="98" y="282" width="190" height="16" rx="8" fill="#0EA5E9" fill-opacity="0.92"/>
+  <rect x="98" y="318" width="130" height="16" rx="8" fill="#0EA5E9" fill-opacity="0.82"/>
+  <rect x="98" y="354" width="160" height="16" rx="8" fill="#0EA5E9" fill-opacity="0.72"/>
+</svg>
